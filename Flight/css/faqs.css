@@ -1,0 +1,25 @@
+.faq-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.faq-container h1 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.faq-item {
+    margin-bottom: 20px;
+}
+
+.faq-item h3 {
+    font-size: 1.5em;
+    margin-bottom: 5px;
+    color: #1D1A39;
+}
+
+.faq-item p {
+    font-size: 1em;
+    color: #555;
+}

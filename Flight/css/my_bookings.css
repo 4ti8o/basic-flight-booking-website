@@ -1,0 +1,104 @@
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #1D1A39;
+    color: white;
+    font-size: 1.1em;
+}
+
+td {
+    background-color: #f9f9f9;
+}
+
+td:hover {
+    background-color: #f1f1f1;
+    cursor: pointer;
+}
+
+table tr:nth-child(even) td {
+    background-color: #f1f1f1;
+}
+
+table tr:nth-child(odd) td {
+    background-color: #ffffff;
+}
+
+table caption {
+    font-size: 1.5em;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+.view-deets {
+    color: #1D1A39;
+    ;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.view-deets:hover {
+    color: #E8BCB9;
+}
+
+table .actions {
+    display: flex;
+    justify-content: center;
+}
+
+table .actions .view-deets {
+    background-color: #003366;
+    color: white;
+    padding: 8px 16px;
+    font-size: 1em;
+    border-radius: 4px;
+    text-decoration: none;
+    margin-top: 5px;
+}
+
+table .actions .view-deets:hover {
+    background-color: #E8BCB9;
+    color: #003366;
+}
+
+@media (max-width: 768px) {
+    table {
+        font-size: 0.9em;
+    }
+
+    th, td {
+        padding: 8px 10px;
+    }
+}
+
+/* Center align the bookings container */
+.bookings-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Style for the heading */
+.bookings-container h1 {
+    font-size: 2em;
+    color: #003366; /* Example color */
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+

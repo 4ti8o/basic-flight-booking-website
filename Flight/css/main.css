@@ -1,0 +1,340 @@
+body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    background: #e0e2e8;
+    height: 100vh; /* Full viewport height */
+}
+
+.logotx{
+  color: white;
+}
+.logotx:hover{
+  color: #E8BCB9;
+}
+
+.username{
+    text-align: center;
+    margin: 0px 10px 0px;
+    padding: 0;
+    color: #E8BCB9;
+}
+
+.hlight{
+  text-align: center;
+  margin: 0px 10px 0px;
+  padding: 0;
+  color: #E8BCB9;
+}
+
+header {
+    width: 100%;
+    display: flex;
+    background-color: #1D1A39;
+    padding: 1%;
+    position: fixed;  /* Change from relative to fixed */
+    top: 0;  /* Position the header at the top of the page */
+    left: 0;  /* Ensure the header stretches across the full width */
+    right: 0;
+    color: white;
+    z-index: 1000;  /* Keeps the header above other content */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);  /* Optional: Adds shadow for a floating effect */
+    padding: 0px;  /* Adjust padding to match the design */
+  }
+
+.placeholder {
+    width: 100%;
+    height: 10px;
+    display: flex;
+    background-color: #1D1A39;
+    padding: 1%;
+    position: sticky; /* Keeps it at the top during scrolling */
+    top: 0;
+    left: 0;          /* Position the header at the top of the page */
+    color: white;
+}
+
+.userinfo{
+  align-items: center;
+}
+
+.user-nav{
+  display: flex;
+  align-: center;
+}
+
+/* Nav Bar */
+li {
+    list-style: none;
+  }
+  
+  a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 1rem;
+  }
+  
+  a:hover {
+    color: #E8BCB9;
+  }
+
+  .navbar {
+    padding: 10px;
+    width: 100%;
+    height: 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .logo:hover{
+    transform: scale(1.05);
+    color: #E8BCB9;
+  }
+  
+  .navbar .userinfo a {
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+  
+  .navbar .dropdown-menu{
+    display: flexbox;
+    align-items: center;
+  }
+  
+  .navbar .nav ul {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+  }
+  
+  .navbar .menu {
+    color: #fff;
+    font-size: 1.5rem;
+    cursor: pointer;
+    display: none;
+  }
+  
+  
+  .highlight {
+    height: 100%;
+    width: 20%;
+    background-color: #1D1A39;
+    color: #fff;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: scale 0.2s ease;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 0 auto;
+  }
+  
+  .highlight:hover {
+    transform: scale(1.05);
+    color: #E8BCB9;
+  }
+  
+  .highlight:active {
+    transform: scale(0.95);
+  }
+  
+  .dropdown-menu {
+    position: absolute;
+    top: 60px;
+    width: 250px;
+    height: 0;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 10px;
+    overflow: hidden;
+    display: none;
+    left: 50%;
+    transform: translateX(-50%); /* This centers the dropdown horizontally */
+    padding-top: 1rem;  /* Ensures content inside is spaced properly */
+  }
+  
+  .dropdown-menu li {
+    padding: 0.7rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .dropdown-menu .highlight {
+    display: flex;  /* Ensures button is a flexbox item */
+    justify-content: center;
+    width: 70%;   /* Ensures the button takes full width */
+    margin-top: 1rem; /* Adds space between the menu items and the button */
+    transform: translateX(0%)
+  }
+  
+  .dropdown-menu.open {
+    height: 325px;
+    width: 100%;
+    max-width: 100%;
+    left: 50%; /* Ensures the dropdown is centered */
+    transform: translateX(-50%); /* Center the dropdown */
+  }
+  
+  .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 100vh;
+    background-color: transparent;
+  }
+  
+  /* Nav Bar Ends */
+  
+  /* Responsive */
+  @media (max-width: 992px) {
+    .navbar .nav ul {
+        display: none;
+    }
+    
+    .navbar .menu {
+        display: flex;
+    }
+    
+    .navbar .menu i {
+        display: inline-block;
+    }
+    
+    .navbar .highlight {
+        display: none;
+    }
+    
+    .dropdown-menu {
+        display: block;
+    }
+    
+    .dropdown-menu .highlight {
+        display: block;
+        margin-top: 1rem;
+    }
+  }
+
+
+
+.reviews-cont{
+  display: flex;
+  justify-content: center;
+  margin: 0;
+}
+
+.reviews {
+  padding: 0%;
+  position: relative;
+  width: 90%;
+  overflow: hidden;
+  margin: 20px 0;
+}
+.reviews-wrapper {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+.review {
+  min-width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: center;
+  background-color: #E8BCB9;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.review p {
+  margin: 0;
+}
+.review-author {
+  font-weight: bold;
+}
+.review-content {
+  color: #1D1A39;
+  font-style: italic;
+}
+
+footer {
+    display: block;
+    unicode-bidi: isolate;
+    color: #E8BCB9;
+    background-image: linear-gradient(#1D1A39,#080716), url(pic/profPic4.jpg);
+    opacity: 0.9;
+}
+  
+.footer__container {
+    padding: 1%;
+    display: grid;
+    grid-template-columns: 2fr repeat(2, 1fr);
+    gap: 5rem;
+}
+  
+.footer__col h3 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: var(--white);
+    margin-bottom: 1rem;
+}
+  
+.footer__col h4 {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: var(--white);
+    margin-bottom: 1rem;
+}
+  
+.footer__col p {
+    color: var(--extra-light);
+    margin-bottom: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+  
+.footer__col p:hover {
+    color: var(--white);
+}
+  
+.footer__bar {
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    border-top: 1px solid var(--extra-light);
+}
+  
+.footer__bar p {
+    font-size: 0.9rem;
+    color: var(--extra-light);
+}
+
+.flink{
+  color: #E8BCB9;
+}
+
+.Copyright-cont{
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 2%;
+}
+
+.c-right{
+    text-align: center;
+}
+
+/* ADAPTIVE  */
+
+@media (width < 1200px) {
+  
+  .memories__grid {
+    gap: 3rem;
+  }
+}
